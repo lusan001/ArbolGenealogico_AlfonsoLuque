@@ -67,13 +67,3 @@ python arbol_genealogico_alfonso.py
 4. Revisa la relacion inferida por el motor.
 5. Prueba la opcion `6` para agregar miembros y volver a consultar.
 
-## Objetivo academico
-
-Esta practica demuestra el uso de:
-
-- Representacion de conocimiento con hechos.
-- Razonamiento simbolico basado en reglas.
-- Encadenamiento de inferencias en un sistema experto.
-
----
-
